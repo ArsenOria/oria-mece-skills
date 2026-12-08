@@ -1,0 +1,28 @@
+{
+  "id": "skill-comparison",
+  "right_title": "Oria connector",
+  "right_kind": "documented",
+  "story": {
+    "headline": ["MECE"],
+    "description": "Check category assignments for overlaps and gaps. Build an answer-first storyline from the evidence.",
+    "result": {
+      "label": "Claude category audit",
+      "value": "1 overlap, 1 gap",
+      "detail": "Case L03 appears in two categories. Case L08 has no category."
+    },
+    "draft": {
+      "label": "Draft category assignments",
+      "headline": "Library registration support cases",
+      "rows": [["Eligibility", "L01, L02, L03"], ["Account setup", "L03, L04, L05, L06"], ["Confirmation", "L07"]],
+      "note": "L03 was counted twice, and L08 was omitted.",
+      "highlight": true
+    },
+    "slide": {
+      "eyebrow": "Library registration / Support handoffs",
+      "headline": "Improve registration in three steps",
+      "exhibit": {"type": "tree", "root": "Improve library registration", "branches": ["Clarify eligibility checks", "Make setup errors actionable", "Confirm completion and next steps"]},
+      "note": "Source: synthetic library log. Reviewed causes across eight cases."
+    },
+    "flow": ["Audit the case assignments", "Build an answer-first storyline", "Export editable PowerPoint with Oria"]
+  }
+}

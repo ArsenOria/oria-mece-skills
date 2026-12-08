@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "scope": "Eight support cases in a synthetic municipal-library registration pilot",
+  "case_ids": ["L01", "L02", "L03", "L04", "L05", "L06", "L07", "L08"],
+  "categories": [
+    {"label": "Eligibility", "case_ids": ["L01", "L02", "L03"]},
+    {"label": "Account setup", "case_ids": ["L03", "L04", "L05", "L06"]},
+    {"label": "Confirmation", "case_ids": ["L07"]}
+  ]
+}

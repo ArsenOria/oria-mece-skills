@@ -1,0 +1,12 @@
+{
+  "should_trigger": [
+    "Build a Pyramid Principle storyline from these reviewed categories and evidence.",
+    "Put the answer first, order the arguments, and attach source locators.",
+    "Flag missing or misassigned source observations in this storyline."
+  ],
+  "should_not_trigger": [
+    "Find category overlap and missing IDs in this draft tree.",
+    "Measure every shape on this slide canvas.",
+    "Rewrite this email as an apology."
+  ]
+}

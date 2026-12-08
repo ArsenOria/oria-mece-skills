@@ -1,0 +1,12 @@
+{
+  "should_trigger": [
+    "Audit these issue-tree category assignments for MECE overlap and gaps.",
+    "Which case IDs are assigned to multiple sibling categories?",
+    "Find cases missing under this nested classification parent."
+  ],
+  "should_not_trigger": [
+    "Build a storyline from the audited categories and source snippets.",
+    "Create an editable deck with my company style.",
+    "Proofread this paragraph for punctuation."
+  ]
+}

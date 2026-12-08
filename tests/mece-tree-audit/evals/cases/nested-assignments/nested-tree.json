@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "scope": "Three synthetic arts-center support cases",
+  "case_ids": [
+    "P01",
+    "P02",
+    "P03"
+  ],
+  "categories": [
+    {
+      "label": "Bookings",
+      "case_ids": [
+        "P01",
+        "P02"
+      ],
+      "children": [
+        {
+          "label": "Schedule",
+          "case_ids": [
+            "P01",
+            "P03"
+          ]
+        },
+        {
+          "label": "Change request",
+          "case_ids": [
+            "P01",
+            "P01",
+            "P99"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Admissions",
+      "case_ids": [
+        "P03"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "oria-mece-skills",
+  "owner": {
+    "name": "Oria (Oria One Inc.)"
+  },
+  "plugins": [
+    {
+      "name": "oria-mece",
+      "source": "./",
+      "version": "0.1.0",
+      "description": "Audit a MECE category tree and build a source-linked Pyramid Principle storyline."
+    }
+  ]
+}

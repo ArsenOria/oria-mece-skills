@@ -1,0 +1,8 @@
+{
+  "script": "skills/pyramid-storyline/scripts/build_story.py",
+  "args": [
+    "corrected-audit.json",
+    "storyline.json"
+  ],
+  "expected": "expected.md"
+}

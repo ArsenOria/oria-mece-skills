@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "question": "What should the library improve in its registration pilot?",
+  "answer": "Improve registration in three steps",
+  "arguments": [
+    {
+      "category": "Eligibility",
+      "point": "Clarify eligibility checks before the form",
+      "evidence": [
+        {"case_id": "L01", "observation": "A resident asked which address proofs the library accepts.", "locator": "Synthetic registration log, row L01"},
+        {"case_id": "L02", "observation": "A parent asked how a minor qualifies for a card.", "locator": "Synthetic registration log, row L02"},
+        {"case_id": "L03", "observation": "The address check stopped registration before an account could be created.", "locator": "Synthetic registration log, row L03"}
+      ]
+    },
+    {
+      "category": "Account setup",
+      "point": "Make account setup errors actionable",
+      "evidence": [
+        {"case_id": "L04", "observation": "The name form rejected a hyphen without guidance.", "locator": "Synthetic registration log, row L04"},
+        {"case_id": "L05", "observation": "The password rules appeared only after a failed submission.", "locator": "Synthetic registration log, row L05"},
+        {"case_id": "L06", "observation": "An existing account blocked a second registration without offering recovery.", "locator": "Synthetic registration log, row L06"}
+      ]
+    },
+    {
+      "category": "Confirmation",
+      "point": "Confirm completion and show the next step",
+      "evidence": [
+        {"case_id": "L07", "observation": "The success screen gave no timeline for the welcome email.", "locator": "Synthetic registration log, row L07"},
+        {"case_id": "L08", "observation": "The welcome email did not tell the reader how to activate the card.", "locator": "Synthetic registration log, row L08"}
+      ]
+    }
+  ]
+}

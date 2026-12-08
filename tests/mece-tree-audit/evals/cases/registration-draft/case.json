@@ -1,0 +1,7 @@
+{
+  "script": "skills/mece-tree-audit/scripts/audit_tree.py",
+  "args": [
+    "draft-tree.json"
+  ],
+  "expected": "expected.md"
+}
